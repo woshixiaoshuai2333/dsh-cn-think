@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Chinese reasoning",
+    "description": "Asks the model to think in Simplified Chinese, with a settings page for the switch and status.",
+    "detail": "docs/DETAIL.md"
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "name": "dsh-cn-think",
+  "version": "0.1.0",
+  "type": "module",
+  "description": "让模型用中文思考：向 system prompt 注入中文化推理要求，并在设置页提供开关与运行状态自证。",
+  "exports": {
+    ".": "./lib/index.js",
+    "./client": "./lib/client.js",
+    "./cordis.patch.yml": "./cordis.patch.yml",
+    "./locale/en.json": "./locale/en.json",
+    "./locale/zh.json": "./locale/zh.json",
+    "./icon": "./icon.svg",
+    "./docs/DETAIL.md": "./docs/DETAIL.md",
+    "./package.json": "./package.json"
+  },
+  "engines": {
+    "dsh": ">=0.3.0-rc.1",
+    "node": ">=22"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web"
+    }
+  },
+  "files": [
+    "lib",
+    "cordis.patch.yml",
+    "locale",
+    "icon.svg",
+    "docs",
+    "README.md",
+    "LICENSE"
+  ],
+  "keywords": [
+    "dsh-plugin",
+    "reasoning",
+    "chinese",
+    "system-prompt"
+  ],
+  "license": "MIT",
+  "author": "张天乐 (Tianle Zhang)"
+}

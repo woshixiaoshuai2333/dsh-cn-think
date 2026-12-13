@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "中文思考",
+    "description": "让模型用中文进行思考（推理），设置页里能看开关和运行状态。",
+    "detail": "docs/DETAIL.md"
+  }
+}

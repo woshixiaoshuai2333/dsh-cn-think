@@ -1,8 +1,13 @@
 {
   "name": "dsh-cn-think",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "type": "module",
   "description": "让模型用中文思考：向 system prompt 注入中文化推理要求，并在设置页提供开关与运行状态自证。",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/woshixiaoshuai2333/dsh-cn-think.git"
+  },
+  "homepage": "https://github.com/woshixiaoshuai2333/dsh-cn-think",
   "exports": {
     ".": "./lib/index.js",
     "./client": "./lib/client.js",
